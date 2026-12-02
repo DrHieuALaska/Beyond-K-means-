@@ -1,0 +1,1626 @@
+{
+  "started_utc": "2026-11-30T14:02:05.792019+00:00",
+  "config_source": "rare_clusters.json",
+  "run_count": 1968,
+  "datasets": [
+    {
+      "scenario_id": "rare_0p5pct_clean",
+      "data_seed": 7001,
+      "shape": [
+        5000,
+        2
+      ],
+      "sha256": {
+        "points": "5e69f311d4d53c419f16ce48ba6668005c1dba00c46f0d65fd14ad6cec89786e",
+        "labels": "39a07e23cacb8a7d8e5b4ed09ba1def33419392b2716d025f0f07d2c957cf10d",
+        "means": "d5467355cf2ff2e2fef3c2a48721777db2b7e678cde58f7a9c9bb41a15a7718f"
+      },
+      "scenario": {
+        "id": "rare_0p5pct_clean",
+        "dimension": 2,
+        "contamination": "none",
+        "rare_fraction": 0.005
+      },
+      "n_inliers": 5000,
+      "n_outliers": 0,
+      "outlier_fraction": 0.0,
+      "inlier_counts": [
+        1244,
+        1244,
+        1244,
+        1243,
+        25
+      ],
+      "rms_radius": 1.4142135623730951
+    },
+    {
+      "scenario_id": "rare_0p5pct_clean",
+      "data_seed": 7002,
+      "shape": [
+        5000,
+        2
+      ],
+      "sha256": {
+        "points": "b34d48794523ad0c49a2afc16aa13ebe8512227298aa7c3f01350fa78d5c2a96",
+        "labels": "39a07e23cacb8a7d8e5b4ed09ba1def33419392b2716d025f0f07d2c957cf10d",
+        "means": "02c93a08d697ca7df07a87c0386381b5a7271625fe26eda76f3142c1dd4a4f74"
+      },
+      "scenario": {
+        "id": "rare_0p5pct_clean",
+        "dimension": 2,
+        "contamination": "none",
+        "rare_fraction": 0.005
+      },
+      "n_inliers": 5000,
+      "n_outliers": 0,
+      "outlier_fraction": 0.0,
+      "inlier_counts": [
+        1244,
+        1244,
+        1244,
+        1243,
+        25
+      ],
+      "rms_radius": 1.4142135623730951
+    },
+    {
+      "scenario_id": "rare_0p5pct_clean",
+      "data_seed": 7003,
+      "shape": [
+        5000,
+        2
+      ],
+      "sha256": {
+        "points": "97c81833fa3bc2975db54663817d7696e0279b666cb1ebae78e1ff711111d531",
+        "labels": "39a07e23cacb8a7d8e5b4ed09ba1def33419392b2716d025f0f07d2c957cf10d",
+        "means": "418d9dee784c761aca138468b4e5fde6fcfe8feeae04501b7a172429d4b66cce"
+      },
+      "scenario": {
+        "id": "rare_0p5pct_clean",
+        "dimension": 2,
+        "contamination": "none",
+        "rare_fraction": 0.005
+      },
+      "n_inliers": 5000,
+      "n_outliers": 0,
+      "outlier_fraction": 0.0,
+      "inlier_counts": [
+        1244,
+        1244,
+        1244,
+        1243,
+        25
+      ],
+      "rms_radius": 1.4142135623730951
+    },
+    {
+      "scenario_id": "rare_0p5pct_clean",
+      "data_seed": 7004,
+      "shape": [
+        5000,
+        2
+      ],
+      "sha256": {
+        "points": "a726bfc30ea02e5722c81de365534f1eb1916ce5dee76e0c32a9cb9d6386d9bd",
+        "labels": "39a07e23cacb8a7d8e5b4ed09ba1def33419392b2716d025f0f07d2c957cf10d",
+        "means": "46023770d5cf11f4a458fbf773d904df8201433d3cb09c736eb772b75892308c"
+      },
+      "scenario": {
+        "id": "rare_0p5pct_clean",
+        "dimension": 2,
+        "contamination": "none",
+        "rare_fraction": 0.005
+      },
+      "n_inliers": 5000,
+      "n_outliers": 0,
+      "outlier_fraction": 0.0,
+      "inlier_counts": [
+        1244,
+        1244,
+        1244,
+        1243,
+        25
+      ],
+      "rms_radius": 1.4142135623730951
+    },
+    {
+      "scenario_id": "rare_0p5pct_clean",
+      "data_seed": 7005,
+      "shape": [
+        5000,
+        2
+      ],
+      "sha256": {
+        "points": "5f26988e1de9284cbf52c809c7a792accd6c1c67af1b2316500c89a48672288a",
+        "labels": "39a07e23cacb8a7d8e5b4ed09ba1def33419392b2716d025f0f07d2c957cf10d",
+        "means": "c586923357be675850fc8cc61045fbbd31eed371062a314022fdb8257ceff40a"
+      },
+      "scenario": {
+        "id": "rare_0p5pct_clean",
+        "dimension": 2,
+        "contamination": "none",
+        "rare_fraction": 0.005
+      },
+      "n_inliers": 5000,
+      "n_outliers": 0,
+      "outlier_fraction": 0.0,
+      "inlier_counts": [
+        1244,
+        1244,
+        1244,
+        1243,
+        25
+      ],
+      "rms_radius": 1.4142135623730951
+    },
+    {
+      "scenario_id": "rare_0p5pct_clean",
+      "data_seed": 7006,
+      "shape": [
+        5000,
+        2
+      ],
+      "sha256": {
+        "points": "7cb2884f021ba04ee87f84961f0826cecf191d55071b72122106593e1b800dcc",
+        "labels": "39a07e23cacb8a7d8e5b4ed09ba1def33419392b2716d025f0f07d2c957cf10d",
+        "means": "06ebbf67ca47b87b07b5b8cc5e574f7ffed2bdfef67a6d16faf970713b720fc1"
+      },
+      "scenario": {
+        "id": "rare_0p5pct_clean",
+        "dimension": 2,
+        "contamination": "none",
+        "rare_fraction": 0.005
+      },
+      "n_inliers": 5000,
+      "n_outliers": 0,
+      "outlier_fraction": 0.0,
+      "inlier_counts": [
+        1244,
+        1244,
+        1244,
+        1243,
+        25
+      ],
+      "rms_radius": 1.4142135623730951
+    },
+    {
+      "scenario_id": "rare_0p5pct_clean",
+      "data_seed": 7007,
+      "shape": [
+        5000,
+        2
+      ],
+      "sha256": {
+        "points": "3a8feaad31351d3a885f1970961d5aaba69ff35facf4ad269a6c34e5855da6e7",
+        "labels": "39a07e23cacb8a7d8e5b4ed09ba1def33419392b2716d025f0f07d2c957cf10d",
+        "means": "b5bce84c32c53a3f53a69164c26c42a21c0fbd3e687cd415c87a2f5a9fcc375e"
+      },
+      "scenario": {
+        "id": "rare_0p5pct_clean",
+        "dimension": 2,
+        "contamination": "none",
+        "rare_fraction": 0.005
+      },
+      "n_inliers": 5000,
+      "n_outliers": 0,
+      "outlier_fraction": 0.0,
+      "inlier_counts": [
+        1244,
+        1244,
+        1244,
+        1243,
+        25
+      ],
+      "rms_radius": 1.4142135623730951
+    },
+    {
+      "scenario_id": "rare_0p5pct_clean",
+      "data_seed": 7008,
+      "shape": [
+        5000,
+        2
+      ],
+      "sha256": {
+        "points": "edfb20e139fad8585e8a228ebf144a05478224aa53fda0c88fd4ad6e648f5ee1",
+        "labels": "39a07e23cacb8a7d8e5b4ed09ba1def33419392b2716d025f0f07d2c957cf10d",
+        "means": "8bc52234f4b8e3f9c32124940448d89ddadb738d4d838b36cbb561c596775a8d"
+      },
+      "scenario": {
+        "id": "rare_0p5pct_clean",
+        "dimension": 2,
+        "contamination": "none",
+        "rare_fraction": 0.005
+      },
+      "n_inliers": 5000,
+      "n_outliers": 0,
+      "outlier_fraction": 0.0,
+      "inlier_counts": [
+        1244,
+        1244,
+        1244,
+        1243,
+        25
+      ],
+      "rms_radius": 1.4142135623730951
+    },
+    {
+      "scenario_id": "rare_0p5pct_matched",
+      "data_seed": 7001,
+      "shape": [
+        5025,
+        2
+      ],
+      "sha256": {
+        "points": "fd5857a6cf90ba1700488713c376fc0e58a525a4f97f579a7a88b5178f3803e2",
+        "labels": "1dc3fea47dea40ff63c4d7d104eefb669e61c6e7510a6f037a3a31737e483ffd",
+        "means": "d5467355cf2ff2e2fef3c2a48721777db2b7e678cde58f7a9c9bb41a15a7718f"
+      },
+      "scenario": {
+        "id": "rare_0p5pct_matched",
+        "dimension": 2,
+        "contamination": "matched",
+        "rare_fraction": 0.005
+      },
+      "n_inliers": 5000,
+      "n_outliers": 25,
+      "outlier_fraction": 0.004975124378109453,
+      "inlier_counts": [
+        1244,
+        1244,
+        1244,
+        1243,
+        25
+      ],
+      "rms_radius": 1.4142135623730951,
+      "outlier_distance_rms": {
+        "min": 1.423178982099068,
+        "median": 3.431018714305576,
+        "max": 4.5064524592429835
+      }
+    },
+    {
+      "scenario_id": "rare_0p5pct_matched",
+      "data_seed": 7002,
+      "shape": [
+        5025,
+        2
+      ],
+      "sha256": {
+        "points": "73675a1fcbf42c0dcdc4bca445c2076f48a4217786df921b5e85c8b715112758",
+        "labels": "1dc3fea47dea40ff63c4d7d104eefb669e61c6e7510a6f037a3a31737e483ffd",
+        "means": "02c93a08d697ca7df07a87c0386381b5a7271625fe26eda76f3142c1dd4a4f74"
+      },
+      "scenario": {
+        "id": "rare_0p5pct_matched",
+        "dimension": 2,
+        "contamination": "matched",
+        "rare_fraction": 0.005
+      },
+      "n_inliers": 5000,
+      "n_outliers": 25,
+      "outlier_fraction": 0.004975124378109453,
+      "inlier_counts": [
+        1244,
+        1244,
+        1244,
+        1243,
+        25
+      ],
+      "rms_radius": 1.4142135623730951,
+      "outlier_distance_rms": {
+        "min": 2.386847794469312,
+        "median": 3.3239808309118635,
+        "max": 5.037190016109745
+      }
+    },
+    {
+      "scenario_id": "rare_0p5pct_matched",
+      "data_seed": 7003,
+      "shape": [
+        5025,
+        2
+      ],
+      "sha256": {
+        "points": "d79822934a33cee7710e05f7673733a62b7d0e1dea1c5669ac0d3ad38c6a23c3",
+        "labels": "1dc3fea47dea40ff63c4d7d104eefb669e61c6e7510a6f037a3a31737e483ffd",
+        "means": "418d9dee784c761aca138468b4e5fde6fcfe8feeae04501b7a172429d4b66cce"
+      },
+      "scenario": {
+        "id": "rare_0p5pct_matched",
+        "dimension": 2,
+        "contamination": "matched",
+        "rare_fraction": 0.005
+      },
+      "n_inliers": 5000,
+      "n_outliers": 25,
+      "outlier_fraction": 0.004975124378109453,
+      "inlier_counts": [
+        1244,
+        1244,
+        1244,
+        1243,
+        25
+      ],
+      "rms_radius": 1.4142135623730951,
+      "outlier_distance_rms": {
+        "min": 2.404910439252551,
+        "median": 3.522928692428883,
+        "max": 4.310651940430726
+      }
+    },
+    {
+      "scenario_id": "rare_0p5pct_matched",
+      "data_seed": 7004,
+      "shape": [
+        5025,
+        2
+      ],
+      "sha256": {
+        "points": "287c6d896b60c3cc185a672d2c864f3304d35657e099b81b2bf53fa3a153a924",
+        "labels": "1dc3fea47dea40ff63c4d7d104eefb669e61c6e7510a6f037a3a31737e483ffd",
+        "means": "46023770d5cf11f4a458fbf773d904df8201433d3cb09c736eb772b75892308c"
+      },
+      "scenario": {
+        "id": "rare_0p5pct_matched",
+        "dimension": 2,
+        "contamination": "matched",
+        "rare_fraction": 0.005
+      },
+      "n_inliers": 5000,
+      "n_outliers": 25,
+      "outlier_fraction": 0.004975124378109453,
+      "inlier_counts": [
+        1244,
+        1244,
+        1244,
+        1243,
+        25
+      ],
+      "rms_radius": 1.4142135623730951,
+      "outlier_distance_rms": {
+        "min": 2.4214816630795544,
+        "median": 3.6030251650356084,
+        "max": 4.657635236300876
+      }
+    },
+    {
+      "scenario_id": "rare_0p5pct_matched",
+      "data_seed": 7005,
+      "shape": [
+        5025,
+        2
+      ],
+      "sha256": {
+        "points": "3d601d0519dab358741cd478387b64dd662cb1d06441c5c6196941b8c2ec40ac",
+        "labels": "1dc3fea47dea40ff63c4d7d104eefb669e61c6e7510a6f037a3a31737e483ffd",
+        "means": "c586923357be675850fc8cc61045fbbd31eed371062a314022fdb8257ceff40a"
+      },
+      "scenario": {
+        "id": "rare_0p5pct_matched",
+        "dimension": 2,
+        "contamination": "matched",
+        "rare_fraction": 0.005
+      },
+      "n_inliers": 5000,
+      "n_outliers": 25,
+      "outlier_fraction": 0.004975124378109453,
+      "inlier_counts": [
+        1244,
+        1244,
+        1244,
+        1243,
+        25
+      ],
+      "rms_radius": 1.4142135623730951,
+      "outlier_distance_rms": {
+        "min": 2.2981036443310794,
+        "median": 3.4378361739247296,
+        "max": 4.686738293887897
+      }
+    },
+    {
+      "scenario_id": "rare_0p5pct_matched",
+      "data_seed": 7006,
+      "shape": [
+        5025,
+        2
+      ],
+      "sha256": {
+        "points": "512dd031dbc9c0210e1b824d79e52fd52125a1fe5689f63778b9c83869d21b76",
+        "labels": "1dc3fea47dea40ff63c4d7d104eefb669e61c6e7510a6f037a3a31737e483ffd",
+        "means": "06ebbf67ca47b87b07b5b8cc5e574f7ffed2bdfef67a6d16faf970713b720fc1"
+      },
+      "scenario": {
+        "id": "rare_0p5pct_matched",
+        "dimension": 2,
+        "contamination": "matched",
+        "rare_fraction": 0.005
+      },
+      "n_inliers": 5000,
+      "n_outliers": 25,
+      "outlier_fraction": 0.004975124378109453,
+      "inlier_counts": [
+        1244,
+        1244,
+        1244,
+        1243,
+        25
+      ],
+      "rms_radius": 1.4142135623730951,
+      "outlier_distance_rms": {
+        "min": 2.1453225946399175,
+        "median": 3.369845562870595,
+        "max": 4.2202980022655145
+      }
+    },
+    {
+      "scenario_id": "rare_0p5pct_matched",
+      "data_seed": 7007,
+      "shape": [
+        5025,
+        2
+      ],
+      "sha256": {
+        "points": "f04ea63cc69f0d51982cec98eb7f1bbc1f2ed58297ae36af46cac703ff9a4443",
+        "labels": "1dc3fea47dea40ff63c4d7d104eefb669e61c6e7510a6f037a3a31737e483ffd",
+        "means": "b5bce84c32c53a3f53a69164c26c42a21c0fbd3e687cd415c87a2f5a9fcc375e"
+      },
+      "scenario": {
+        "id": "rare_0p5pct_matched",
+        "dimension": 2,
+        "contamination": "matched",
+        "rare_fraction": 0.005
+      },
+      "n_inliers": 5000,
+      "n_outliers": 25,
+      "outlier_fraction": 0.004975124378109453,
+      "inlier_counts": [
+        1244,
+        1244,
+        1244,
+        1243,
+        25
+      ],
+      "rms_radius": 1.4142135623730951,
+      "outlier_distance_rms": {
+        "min": 2.1092947826683983,
+        "median": 3.379898473947766,
+        "max": 4.089510770740737
+      }
+    },
+    {
+      "scenario_id": "rare_0p5pct_matched",
+      "data_seed": 7008,
+      "shape": [
+        5025,
+        2
+      ],
+      "sha256": {
+        "points": "c045f5f200ff40684bc4c2d83fee705919973501b87bae2be9c1bb0ed1c8311c",
+        "labels": "1dc3fea47dea40ff63c4d7d104eefb669e61c6e7510a6f037a3a31737e483ffd",
+        "means": "8bc52234f4b8e3f9c32124940448d89ddadb738d4d838b36cbb561c596775a8d"
+      },
+      "scenario": {
+        "id": "rare_0p5pct_matched",
+        "dimension": 2,
+        "contamination": "matched",
+        "rare_fraction": 0.005
+      },
+      "n_inliers": 5000,
+      "n_outliers": 25,
+      "outlier_fraction": 0.004975124378109453,
+      "inlier_counts": [
+        1244,
+        1244,
+        1244,
+        1243,
+        25
+      ],
+      "rms_radius": 1.4142135623730951,
+      "outlier_distance_rms": {
+        "min": 2.026345840168755,
+        "median": 3.0143565254824036,
+        "max": 4.767504501837855
+      }
+    },
+    {
+      "scenario_id": "rare_1pct_clean",
+      "data_seed": 7001,
+      "shape": [
+        5000,
+        2
+      ],
+      "sha256": {
+        "points": "d478840dc6f6183755d39f5150b2b9995c97fe1ceab0d700c7d8e44fb7e5c767",
+        "labels": "a34084b49262cb177e69b8e92ab16390fddda084ccbbe5b5c860f5d036125b5b",
+        "means": "d5467355cf2ff2e2fef3c2a48721777db2b7e678cde58f7a9c9bb41a15a7718f"
+      },
+      "scenario": {
+        "id": "rare_1pct_clean",
+        "dimension": 2,
+        "contamination": "none",
+        "rare_fraction": 0.01
+      },
+      "n_inliers": 5000,
+      "n_outliers": 0,
+      "outlier_fraction": 0.0,
+      "inlier_counts": [
+        1238,
+        1238,
+        1237,
+        1237,
+        50
+      ],
+      "rms_radius": 1.4142135623730951
+    },
+    {
+      "scenario_id": "rare_1pct_clean",
+      "data_seed": 7002,
+      "shape": [
+        5000,
+        2
+      ],
+      "sha256": {
+        "points": "649f886bf96b117f84f258ffbdde4fcf549438775fc9d4f3aa683dd9b7ff20e6",
+        "labels": "a34084b49262cb177e69b8e92ab16390fddda084ccbbe5b5c860f5d036125b5b",
+        "means": "02c93a08d697ca7df07a87c0386381b5a7271625fe26eda76f3142c1dd4a4f74"
+      },
+      "scenario": {
+        "id": "rare_1pct_clean",
+        "dimension": 2,
+        "contamination": "none",
+        "rare_fraction": 0.01
+      },
+      "n_inliers": 5000,
+      "n_outliers": 0,
+      "outlier_fraction": 0.0,
+      "inlier_counts": [
+        1238,
+        1238,
+        1237,
+        1237,
+        50
+      ],
+      "rms_radius": 1.4142135623730951
+    },
+    {
+      "scenario_id": "rare_1pct_clean",
+      "data_seed": 7003,
+      "shape": [
+        5000,
+        2
+      ],
+      "sha256": {
+        "points": "d35841d1211767cafaad9cbfb9a10db90d429d23fff955b7820e88c9b696493b",
+        "labels": "a34084b49262cb177e69b8e92ab16390fddda084ccbbe5b5c860f5d036125b5b",
+        "means": "418d9dee784c761aca138468b4e5fde6fcfe8feeae04501b7a172429d4b66cce"
+      },
+      "scenario": {
+        "id": "rare_1pct_clean",
+        "dimension": 2,
+        "contamination": "none",
+        "rare_fraction": 0.01
+      },
+      "n_inliers": 5000,
+      "n_outliers": 0,
+      "outlier_fraction": 0.0,
+      "inlier_counts": [
+        1238,
+        1238,
+        1237,
+        1237,
+        50
+      ],
+      "rms_radius": 1.4142135623730951
+    },
+    {
+      "scenario_id": "rare_1pct_clean",
+      "data_seed": 7004,
+      "shape": [
+        5000,
+        2
+      ],
+      "sha256": {
+        "points": "e88a61438b4936bb596a624cc9e81e2d91295bd136e2a32ffdacb29231494d2c",
+        "labels": "a34084b49262cb177e69b8e92ab16390fddda084ccbbe5b5c860f5d036125b5b",
+        "means": "46023770d5cf11f4a458fbf773d904df8201433d3cb09c736eb772b75892308c"
+      },
+      "scenario": {
+        "id": "rare_1pct_clean",
+        "dimension": 2,
+        "contamination": "none",
+        "rare_fraction": 0.01
+      },
+      "n_inliers": 5000,
+      "n_outliers": 0,
+      "outlier_fraction": 0.0,
+      "inlier_counts": [
+        1238,
+        1238,
+        1237,
+        1237,
+        50
+      ],
+      "rms_radius": 1.4142135623730951
+    },
+    {
+      "scenario_id": "rare_1pct_clean",
+      "data_seed": 7005,
+      "shape": [
+        5000,
+        2
+      ],
+      "sha256": {
+        "points": "11ad7b6328f6d35b40752353a78812685c5b0ef52ddf77cf129a0961138b5580",
+        "labels": "a34084b49262cb177e69b8e92ab16390fddda084ccbbe5b5c860f5d036125b5b",
+        "means": "c586923357be675850fc8cc61045fbbd31eed371062a314022fdb8257ceff40a"
+      },
+      "scenario": {
+        "id": "rare_1pct_clean",
+        "dimension": 2,
+        "contamination": "none",
+        "rare_fraction": 0.01
+      },
+      "n_inliers": 5000,
+      "n_outliers": 0,
+      "outlier_fraction": 0.0,
+      "inlier_counts": [
+        1238,
+        1238,
+        1237,
+        1237,
+        50
+      ],
+      "rms_radius": 1.4142135623730951
+    },
+    {
+      "scenario_id": "rare_1pct_clean",
+      "data_seed": 7006,
+      "shape": [
+        5000,
+        2
+      ],
+      "sha256": {
+        "points": "72f5a2316e07389cbff92c0cf4611b1dff8b152ff5578eea871bb659f0223472",
+        "labels": "a34084b49262cb177e69b8e92ab16390fddda084ccbbe5b5c860f5d036125b5b",
+        "means": "06ebbf67ca47b87b07b5b8cc5e574f7ffed2bdfef67a6d16faf970713b720fc1"
+      },
+      "scenario": {
+        "id": "rare_1pct_clean",
+        "dimension": 2,
+        "contamination": "none",
+        "rare_fraction": 0.01
+      },
+      "n_inliers": 5000,
+      "n_outliers": 0,
+      "outlier_fraction": 0.0,
+      "inlier_counts": [
+        1238,
+        1238,
+        1237,
+        1237,
+        50
+      ],
+      "rms_radius": 1.4142135623730951
+    },
+    {
+      "scenario_id": "rare_1pct_clean",
+      "data_seed": 7007,
+      "shape": [
+        5000,
+        2
+      ],
+      "sha256": {
+        "points": "5c7c56eedfb80d4cc5a6342e222cbe47bb0de1b38f6f050df6a3a484dc5770a3",
+        "labels": "a34084b49262cb177e69b8e92ab16390fddda084ccbbe5b5c860f5d036125b5b",
+        "means": "b5bce84c32c53a3f53a69164c26c42a21c0fbd3e687cd415c87a2f5a9fcc375e"
+      },
+      "scenario": {
+        "id": "rare_1pct_clean",
+        "dimension": 2,
+        "contamination": "none",
+        "rare_fraction": 0.01
+      },
+      "n_inliers": 5000,
+      "n_outliers": 0,
+      "outlier_fraction": 0.0,
+      "inlier_counts": [
+        1238,
+        1238,
+        1237,
+        1237,
+        50
+      ],
+      "rms_radius": 1.4142135623730951
+    },
+    {
+      "scenario_id": "rare_1pct_clean",
+      "data_seed": 7008,
+      "shape": [
+        5000,
+        2
+      ],
+      "sha256": {
+        "points": "369db1b5ac5e5239b4e2beb103dae2b27d6ed07b0b5d04943297284ee1e244fc",
+        "labels": "a34084b49262cb177e69b8e92ab16390fddda084ccbbe5b5c860f5d036125b5b",
+        "means": "8bc52234f4b8e3f9c32124940448d89ddadb738d4d838b36cbb561c596775a8d"
+      },
+      "scenario": {
+        "id": "rare_1pct_clean",
+        "dimension": 2,
+        "contamination": "none",
+        "rare_fraction": 0.01
+      },
+      "n_inliers": 5000,
+      "n_outliers": 0,
+      "outlier_fraction": 0.0,
+      "inlier_counts": [
+        1238,
+        1238,
+        1237,
+        1237,
+        50
+      ],
+      "rms_radius": 1.4142135623730951
+    },
+    {
+      "scenario_id": "rare_1pct_matched",
+      "data_seed": 7001,
+      "shape": [
+        5050,
+        2
+      ],
+      "sha256": {
+        "points": "508e2d3f78ed53fa58f838ab3079abe76019fb9623cee5dfce96d24769fa936b",
+        "labels": "f4ec14c0cf57d747870980b45add44dc1e04f2f6d8953b9ffde4376255443a2a",
+        "means": "d5467355cf2ff2e2fef3c2a48721777db2b7e678cde58f7a9c9bb41a15a7718f"
+      },
+      "scenario": {
+        "id": "rare_1pct_matched",
+        "dimension": 2,
+        "contamination": "matched",
+        "rare_fraction": 0.01
+      },
+      "n_inliers": 5000,
+      "n_outliers": 50,
+      "outlier_fraction": 0.009900990099009901,
+      "inlier_counts": [
+        1238,
+        1238,
+        1237,
+        1237,
+        50
+      ],
+      "rms_radius": 1.4142135623730951,
+      "outlier_distance_rms": {
+        "min": 1.423178982099068,
+        "median": 3.367320204678847,
+        "max": 4.768139030031729
+      }
+    },
+    {
+      "scenario_id": "rare_1pct_matched",
+      "data_seed": 7002,
+      "shape": [
+        5050,
+        2
+      ],
+      "sha256": {
+        "points": "0ea1e7edb6e2ca744b0fb46047056e47257029d20537eca40d4a0da2e482b696",
+        "labels": "f4ec14c0cf57d747870980b45add44dc1e04f2f6d8953b9ffde4376255443a2a",
+        "means": "02c93a08d697ca7df07a87c0386381b5a7271625fe26eda76f3142c1dd4a4f74"
+      },
+      "scenario": {
+        "id": "rare_1pct_matched",
+        "dimension": 2,
+        "contamination": "matched",
+        "rare_fraction": 0.01
+      },
+      "n_inliers": 5000,
+      "n_outliers": 50,
+      "outlier_fraction": 0.009900990099009901,
+      "inlier_counts": [
+        1238,
+        1238,
+        1237,
+        1237,
+        50
+      ],
+      "rms_radius": 1.4142135623730951,
+      "outlier_distance_rms": {
+        "min": 2.2790956781821703,
+        "median": 3.245135205821994,
+        "max": 5.037190016109745
+      }
+    },
+    {
+      "scenario_id": "rare_1pct_matched",
+      "data_seed": 7003,
+      "shape": [
+        5050,
+        2
+      ],
+      "sha256": {
+        "points": "fedb891210d4dcc4c1d7300798dda66a3f5af70bc7908706b0394f55e8c640a9",
+        "labels": "f4ec14c0cf57d747870980b45add44dc1e04f2f6d8953b9ffde4376255443a2a",
+        "means": "418d9dee784c761aca138468b4e5fde6fcfe8feeae04501b7a172429d4b66cce"
+      },
+      "scenario": {
+        "id": "rare_1pct_matched",
+        "dimension": 2,
+        "contamination": "matched",
+        "rare_fraction": 0.01
+      },
+      "n_inliers": 5000,
+      "n_outliers": 50,
+      "outlier_fraction": 0.009900990099009901,
+      "inlier_counts": [
+        1238,
+        1238,
+        1237,
+        1237,
+        50
+      ],
+      "rms_radius": 1.4142135623730951,
+      "outlier_distance_rms": {
+        "min": 2.1174546506600627,
+        "median": 3.5080608024831443,
+        "max": 5.111749145209432
+      }
+    },
+    {
+      "scenario_id": "rare_1pct_matched",
+      "data_seed": 7004,
+      "shape": [
+        5050,
+        2
+      ],
+      "sha256": {
+        "points": "55c6601ec480e92d1a966ef0f15c3d4d2a8794a1e45e563bb436fb79cd85a729",
+        "labels": "f4ec14c0cf57d747870980b45add44dc1e04f2f6d8953b9ffde4376255443a2a",
+        "means": "46023770d5cf11f4a458fbf773d904df8201433d3cb09c736eb772b75892308c"
+      },
+      "scenario": {
+        "id": "rare_1pct_matched",
+        "dimension": 2,
+        "contamination": "matched",
+        "rare_fraction": 0.01
+      },
+      "n_inliers": 5000,
+      "n_outliers": 50,
+      "outlier_fraction": 0.009900990099009901,
+      "inlier_counts": [
+        1238,
+        1238,
+        1237,
+        1237,
+        50
+      ],
+      "rms_radius": 1.4142135623730951,
+      "outlier_distance_rms": {
+        "min": 2.245169485119457,
+        "median": 3.5333514598910565,
+        "max": 4.657635236300876
+      }
+    },
+    {
+      "scenario_id": "rare_1pct_matched",
+      "data_seed": 7005,
+      "shape": [
+        5050,
+        2
+      ],
+      "sha256": {
+        "points": "a710e7e9771f7bd1f80f1c9ae5b422c081dba2af0b5ba5c01594666d60d85846",
+        "labels": "f4ec14c0cf57d747870980b45add44dc1e04f2f6d8953b9ffde4376255443a2a",
+        "means": "c586923357be675850fc8cc61045fbbd31eed371062a314022fdb8257ceff40a"
+      },
+      "scenario": {
+        "id": "rare_1pct_matched",
+        "dimension": 2,
+        "contamination": "matched",
+        "rare_fraction": 0.01
+      },
+      "n_inliers": 5000,
+      "n_outliers": 50,
+      "outlier_fraction": 0.009900990099009901,
+      "inlier_counts": [
+        1238,
+        1238,
+        1237,
+        1237,
+        50
+      ],
+      "rms_radius": 1.4142135623730951,
+      "outlier_distance_rms": {
+        "min": 2.1879949241722287,
+        "median": 3.4559086525142075,
+        "max": 4.686738293887897
+      }
+    },
+    {
+      "scenario_id": "rare_1pct_matched",
+      "data_seed": 7006,
+      "shape": [
+        5050,
+        2
+      ],
+      "sha256": {
+        "points": "5f6db038609c0c28a945a3236b9da383a3c367eda262d18e88846f319b772c00",
+        "labels": "f4ec14c0cf57d747870980b45add44dc1e04f2f6d8953b9ffde4376255443a2a",
+        "means": "06ebbf67ca47b87b07b5b8cc5e574f7ffed2bdfef67a6d16faf970713b720fc1"
+      },
+      "scenario": {
+        "id": "rare_1pct_matched",
+        "dimension": 2,
+        "contamination": "matched",
+        "rare_fraction": 0.01
+      },
+      "n_inliers": 5000,
+      "n_outliers": 50,
+      "outlier_fraction": 0.009900990099009901,
+      "inlier_counts": [
+        1238,
+        1238,
+        1237,
+        1237,
+        50
+      ],
+      "rms_radius": 1.4142135623730951,
+      "outlier_distance_rms": {
+        "min": 2.1453225946399175,
+        "median": 3.3413315455459087,
+        "max": 4.676583642797015
+      }
+    },
+    {
+      "scenario_id": "rare_1pct_matched",
+      "data_seed": 7007,
+      "shape": [
+        5050,
+        2
+      ],
+      "sha256": {
+        "points": "1d636dd18a13536e78919855b84961469d552569370a3da82e9167f380da8cbb",
+        "labels": "f4ec14c0cf57d747870980b45add44dc1e04f2f6d8953b9ffde4376255443a2a",
+        "means": "b5bce84c32c53a3f53a69164c26c42a21c0fbd3e687cd415c87a2f5a9fcc375e"
+      },
+      "scenario": {
+        "id": "rare_1pct_matched",
+        "dimension": 2,
+        "contamination": "matched",
+        "rare_fraction": 0.01
+      },
+      "n_inliers": 5000,
+      "n_outliers": 50,
+      "outlier_fraction": 0.009900990099009901,
+      "inlier_counts": [
+        1238,
+        1238,
+        1237,
+        1237,
+        50
+      ],
+      "rms_radius": 1.4142135623730951,
+      "outlier_distance_rms": {
+        "min": 1.9834030043794717,
+        "median": 3.423047233396781,
+        "max": 4.614901792261524
+      }
+    },
+    {
+      "scenario_id": "rare_1pct_matched",
+      "data_seed": 7008,
+      "shape": [
+        5050,
+        2
+      ],
+      "sha256": {
+        "points": "26e42ed9b4eaae179bcf8bb94d06ed943d685e1670a1eec12e2b4876cfa87d1b",
+        "labels": "f4ec14c0cf57d747870980b45add44dc1e04f2f6d8953b9ffde4376255443a2a",
+        "means": "8bc52234f4b8e3f9c32124940448d89ddadb738d4d838b36cbb561c596775a8d"
+      },
+      "scenario": {
+        "id": "rare_1pct_matched",
+        "dimension": 2,
+        "contamination": "matched",
+        "rare_fraction": 0.01
+      },
+      "n_inliers": 5000,
+      "n_outliers": 50,
+      "outlier_fraction": 0.009900990099009901,
+      "inlier_counts": [
+        1238,
+        1238,
+        1237,
+        1237,
+        50
+      ],
+      "rms_radius": 1.4142135623730951,
+      "outlier_distance_rms": {
+        "min": 1.9348510070067866,
+        "median": 3.2923914601628903,
+        "max": 4.767504501837855
+      }
+    },
+    {
+      "scenario_id": "rare_5pct_clean",
+      "data_seed": 7001,
+      "shape": [
+        5000,
+        2
+      ],
+      "sha256": {
+        "points": "e92d861b51316f3d3c330992f47e159756a914c03dc7f6f638744fee8c373f81",
+        "labels": "5eebb34bc1595c2ede42c233404ed2a853df64b070339f5f501e90799583265e",
+        "means": "d5467355cf2ff2e2fef3c2a48721777db2b7e678cde58f7a9c9bb41a15a7718f"
+      },
+      "scenario": {
+        "id": "rare_5pct_clean",
+        "dimension": 2,
+        "contamination": "none",
+        "rare_fraction": 0.05
+      },
+      "n_inliers": 5000,
+      "n_outliers": 0,
+      "outlier_fraction": 0.0,
+      "inlier_counts": [
+        1188,
+        1188,
+        1187,
+        1187,
+        250
+      ],
+      "rms_radius": 1.4142135623730951
+    },
+    {
+      "scenario_id": "rare_5pct_clean",
+      "data_seed": 7002,
+      "shape": [
+        5000,
+        2
+      ],
+      "sha256": {
+        "points": "855ab75a4a9c13541e98a95a90b0382aa1731edcd4c4fc9d60a37526c029b8fc",
+        "labels": "5eebb34bc1595c2ede42c233404ed2a853df64b070339f5f501e90799583265e",
+        "means": "02c93a08d697ca7df07a87c0386381b5a7271625fe26eda76f3142c1dd4a4f74"
+      },
+      "scenario": {
+        "id": "rare_5pct_clean",
+        "dimension": 2,
+        "contamination": "none",
+        "rare_fraction": 0.05
+      },
+      "n_inliers": 5000,
+      "n_outliers": 0,
+      "outlier_fraction": 0.0,
+      "inlier_counts": [
+        1188,
+        1188,
+        1187,
+        1187,
+        250
+      ],
+      "rms_radius": 1.4142135623730951
+    },
+    {
+      "scenario_id": "rare_5pct_clean",
+      "data_seed": 7003,
+      "shape": [
+        5000,
+        2
+      ],
+      "sha256": {
+        "points": "409f3911067f9237e61a46ca6bc74388d1dbde96d7913cb487699f806914f3d6",
+        "labels": "5eebb34bc1595c2ede42c233404ed2a853df64b070339f5f501e90799583265e",
+        "means": "418d9dee784c761aca138468b4e5fde6fcfe8feeae04501b7a172429d4b66cce"
+      },
+      "scenario": {
+        "id": "rare_5pct_clean",
+        "dimension": 2,
+        "contamination": "none",
+        "rare_fraction": 0.05
+      },
+      "n_inliers": 5000,
+      "n_outliers": 0,
+      "outlier_fraction": 0.0,
+      "inlier_counts": [
+        1188,
+        1188,
+        1187,
+        1187,
+        250
+      ],
+      "rms_radius": 1.4142135623730951
+    },
+    {
+      "scenario_id": "rare_5pct_clean",
+      "data_seed": 7004,
+      "shape": [
+        5000,
+        2
+      ],
+      "sha256": {
+        "points": "202e42a1c7bf86e860f8cd3b51428393a08836aa9d290f679e64f53bdaef7d10",
+        "labels": "5eebb34bc1595c2ede42c233404ed2a853df64b070339f5f501e90799583265e",
+        "means": "46023770d5cf11f4a458fbf773d904df8201433d3cb09c736eb772b75892308c"
+      },
+      "scenario": {
+        "id": "rare_5pct_clean",
+        "dimension": 2,
+        "contamination": "none",
+        "rare_fraction": 0.05
+      },
+      "n_inliers": 5000,
+      "n_outliers": 0,
+      "outlier_fraction": 0.0,
+      "inlier_counts": [
+        1188,
+        1188,
+        1187,
+        1187,
+        250
+      ],
+      "rms_radius": 1.4142135623730951
+    },
+    {
+      "scenario_id": "rare_5pct_clean",
+      "data_seed": 7005,
+      "shape": [
+        5000,
+        2
+      ],
+      "sha256": {
+        "points": "9d7f5981a1c28b671ffa16b4f997088e2fa1f925699b41f7bcac4b847deb59b0",
+        "labels": "5eebb34bc1595c2ede42c233404ed2a853df64b070339f5f501e90799583265e",
+        "means": "c586923357be675850fc8cc61045fbbd31eed371062a314022fdb8257ceff40a"
+      },
+      "scenario": {
+        "id": "rare_5pct_clean",
+        "dimension": 2,
+        "contamination": "none",
+        "rare_fraction": 0.05
+      },
+      "n_inliers": 5000,
+      "n_outliers": 0,
+      "outlier_fraction": 0.0,
+      "inlier_counts": [
+        1188,
+        1188,
+        1187,
+        1187,
+        250
+      ],
+      "rms_radius": 1.4142135623730951
+    },
+    {
+      "scenario_id": "rare_5pct_clean",
+      "data_seed": 7006,
+      "shape": [
+        5000,
+        2
+      ],
+      "sha256": {
+        "points": "1aad4d33783122cb7d69a9bca9ef269a8bec5579bf35396c8ea83bb5de9311d4",
+        "labels": "5eebb34bc1595c2ede42c233404ed2a853df64b070339f5f501e90799583265e",
+        "means": "06ebbf67ca47b87b07b5b8cc5e574f7ffed2bdfef67a6d16faf970713b720fc1"
+      },
+      "scenario": {
+        "id": "rare_5pct_clean",
+        "dimension": 2,
+        "contamination": "none",
+        "rare_fraction": 0.05
+      },
+      "n_inliers": 5000,
+      "n_outliers": 0,
+      "outlier_fraction": 0.0,
+      "inlier_counts": [
+        1188,
+        1188,
+        1187,
+        1187,
+        250
+      ],
+      "rms_radius": 1.4142135623730951
+    },
+    {
+      "scenario_id": "rare_5pct_clean",
+      "data_seed": 7007,
+      "shape": [
+        5000,
+        2
+      ],
+      "sha256": {
+        "points": "94a33fd2a7094c0ea8f1ad3e17638fdfccb827ac608134bd9c4e277ce7cf1c09",
+        "labels": "5eebb34bc1595c2ede42c233404ed2a853df64b070339f5f501e90799583265e",
+        "means": "b5bce84c32c53a3f53a69164c26c42a21c0fbd3e687cd415c87a2f5a9fcc375e"
+      },
+      "scenario": {
+        "id": "rare_5pct_clean",
+        "dimension": 2,
+        "contamination": "none",
+        "rare_fraction": 0.05
+      },
+      "n_inliers": 5000,
+      "n_outliers": 0,
+      "outlier_fraction": 0.0,
+      "inlier_counts": [
+        1188,
+        1188,
+        1187,
+        1187,
+        250
+      ],
+      "rms_radius": 1.4142135623730951
+    },
+    {
+      "scenario_id": "rare_5pct_clean",
+      "data_seed": 7008,
+      "shape": [
+        5000,
+        2
+      ],
+      "sha256": {
+        "points": "51f7306558b275c17113ff19d32085dd308a1331fb8fa6c629172076d34d938e",
+        "labels": "5eebb34bc1595c2ede42c233404ed2a853df64b070339f5f501e90799583265e",
+        "means": "8bc52234f4b8e3f9c32124940448d89ddadb738d4d838b36cbb561c596775a8d"
+      },
+      "scenario": {
+        "id": "rare_5pct_clean",
+        "dimension": 2,
+        "contamination": "none",
+        "rare_fraction": 0.05
+      },
+      "n_inliers": 5000,
+      "n_outliers": 0,
+      "outlier_fraction": 0.0,
+      "inlier_counts": [
+        1188,
+        1188,
+        1187,
+        1187,
+        250
+      ],
+      "rms_radius": 1.4142135623730951
+    },
+    {
+      "scenario_id": "rare_5pct_matched",
+      "data_seed": 7001,
+      "shape": [
+        5250,
+        2
+      ],
+      "sha256": {
+        "points": "d98028cbc184f0fb1a95b932f7edf5211d1f5b780cca5aa2a1e3d1dd936f0ed9",
+        "labels": "a98256d5ef17c689593b7e52b67190f1f77b29727c9876821c9764a2650e68a2",
+        "means": "d5467355cf2ff2e2fef3c2a48721777db2b7e678cde58f7a9c9bb41a15a7718f"
+      },
+      "scenario": {
+        "id": "rare_5pct_matched",
+        "dimension": 2,
+        "contamination": "matched",
+        "rare_fraction": 0.05
+      },
+      "n_inliers": 5000,
+      "n_outliers": 250,
+      "outlier_fraction": 0.047619047619047616,
+      "inlier_counts": [
+        1188,
+        1188,
+        1187,
+        1187,
+        250
+      ],
+      "rms_radius": 1.4142135623730951,
+      "outlier_distance_rms": {
+        "min": 1.423178982099068,
+        "median": 3.401591612068303,
+        "max": 5.217158541955649
+      }
+    },
+    {
+      "scenario_id": "rare_5pct_matched",
+      "data_seed": 7002,
+      "shape": [
+        5250,
+        2
+      ],
+      "sha256": {
+        "points": "23190b0da27af9bcd857eb72f14a04357b3d80dcdbcc6929e8d8795413be4eaa",
+        "labels": "a98256d5ef17c689593b7e52b67190f1f77b29727c9876821c9764a2650e68a2",
+        "means": "02c93a08d697ca7df07a87c0386381b5a7271625fe26eda76f3142c1dd4a4f74"
+      },
+      "scenario": {
+        "id": "rare_5pct_matched",
+        "dimension": 2,
+        "contamination": "matched",
+        "rare_fraction": 0.05
+      },
+      "n_inliers": 5000,
+      "n_outliers": 250,
+      "outlier_fraction": 0.047619047619047616,
+      "inlier_counts": [
+        1188,
+        1188,
+        1187,
+        1187,
+        250
+      ],
+      "rms_radius": 1.4142135623730951,
+      "outlier_distance_rms": {
+        "min": 1.901339146143825,
+        "median": 3.240364522976273,
+        "max": 5.421199600987244
+      }
+    },
+    {
+      "scenario_id": "rare_5pct_matched",
+      "data_seed": 7003,
+      "shape": [
+        5250,
+        2
+      ],
+      "sha256": {
+        "points": "0b463ab42d194cf8aa2939e7bde1416c14777063404fc47e0aba65934568d211",
+        "labels": "a98256d5ef17c689593b7e52b67190f1f77b29727c9876821c9764a2650e68a2",
+        "means": "418d9dee784c761aca138468b4e5fde6fcfe8feeae04501b7a172429d4b66cce"
+      },
+      "scenario": {
+        "id": "rare_5pct_matched",
+        "dimension": 2,
+        "contamination": "matched",
+        "rare_fraction": 0.05
+      },
+      "n_inliers": 5000,
+      "n_outliers": 250,
+      "outlier_fraction": 0.047619047619047616,
+      "inlier_counts": [
+        1188,
+        1188,
+        1187,
+        1187,
+        250
+      ],
+      "rms_radius": 1.4142135623730951,
+      "outlier_distance_rms": {
+        "min": 1.7243344761891535,
+        "median": 3.424754354688001,
+        "max": 5.119747833421028
+      }
+    },
+    {
+      "scenario_id": "rare_5pct_matched",
+      "data_seed": 7004,
+      "shape": [
+        5250,
+        2
+      ],
+      "sha256": {
+        "points": "be8b95e688b77a49e543e7476973c55b530f0e54f3fe1fb7f69628b012d09a08",
+        "labels": "a98256d5ef17c689593b7e52b67190f1f77b29727c9876821c9764a2650e68a2",
+        "means": "46023770d5cf11f4a458fbf773d904df8201433d3cb09c736eb772b75892308c"
+      },
+      "scenario": {
+        "id": "rare_5pct_matched",
+        "dimension": 2,
+        "contamination": "matched",
+        "rare_fraction": 0.05
+      },
+      "n_inliers": 5000,
+      "n_outliers": 250,
+      "outlier_fraction": 0.047619047619047616,
+      "inlier_counts": [
+        1188,
+        1188,
+        1187,
+        1187,
+        250
+      ],
+      "rms_radius": 1.4142135623730951,
+      "outlier_distance_rms": {
+        "min": 1.8191129886597857,
+        "median": 3.384462606370735,
+        "max": 4.940915608703139
+      }
+    },
+    {
+      "scenario_id": "rare_5pct_matched",
+      "data_seed": 7005,
+      "shape": [
+        5250,
+        2
+      ],
+      "sha256": {
+        "points": "1edb9183edb590226c8412cdaebda4228a6c46d7851d772523058bfbabf956e8",
+        "labels": "a98256d5ef17c689593b7e52b67190f1f77b29727c9876821c9764a2650e68a2",
+        "means": "c586923357be675850fc8cc61045fbbd31eed371062a314022fdb8257ceff40a"
+      },
+      "scenario": {
+        "id": "rare_5pct_matched",
+        "dimension": 2,
+        "contamination": "matched",
+        "rare_fraction": 0.05
+      },
+      "n_inliers": 5000,
+      "n_outliers": 250,
+      "outlier_fraction": 0.047619047619047616,
+      "inlier_counts": [
+        1188,
+        1188,
+        1187,
+        1187,
+        250
+      ],
+      "rms_radius": 1.4142135623730951,
+      "outlier_distance_rms": {
+        "min": 1.8117209995403118,
+        "median": 3.390389972986717,
+        "max": 5.511856444082048
+      }
+    },
+    {
+      "scenario_id": "rare_5pct_matched",
+      "data_seed": 7006,
+      "shape": [
+        5250,
+        2
+      ],
+      "sha256": {
+        "points": "63bb2515e0d8817d1342fb5ff3a4a060cecb2ee3380d48ac686fe1161e7c52e1",
+        "labels": "a98256d5ef17c689593b7e52b67190f1f77b29727c9876821c9764a2650e68a2",
+        "means": "06ebbf67ca47b87b07b5b8cc5e574f7ffed2bdfef67a6d16faf970713b720fc1"
+      },
+      "scenario": {
+        "id": "rare_5pct_matched",
+        "dimension": 2,
+        "contamination": "matched",
+        "rare_fraction": 0.05
+      },
+      "n_inliers": 5000,
+      "n_outliers": 250,
+      "outlier_fraction": 0.047619047619047616,
+      "inlier_counts": [
+        1188,
+        1188,
+        1187,
+        1187,
+        250
+      ],
+      "rms_radius": 1.4142135623730951,
+      "outlier_distance_rms": {
+        "min": 0.8606366305773381,
+        "median": 3.3145947945481167,
+        "max": 5.100782648607108
+      }
+    },
+    {
+      "scenario_id": "rare_5pct_matched",
+      "data_seed": 7007,
+      "shape": [
+        5250,
+        2
+      ],
+      "sha256": {
+        "points": "2a4c1e14751ff0964fa73224e90221039a80e32f981d61cb16e54a0076f8b688",
+        "labels": "a98256d5ef17c689593b7e52b67190f1f77b29727c9876821c9764a2650e68a2",
+        "means": "b5bce84c32c53a3f53a69164c26c42a21c0fbd3e687cd415c87a2f5a9fcc375e"
+      },
+      "scenario": {
+        "id": "rare_5pct_matched",
+        "dimension": 2,
+        "contamination": "matched",
+        "rare_fraction": 0.05
+      },
+      "n_inliers": 5000,
+      "n_outliers": 250,
+      "outlier_fraction": 0.047619047619047616,
+      "inlier_counts": [
+        1188,
+        1188,
+        1187,
+        1187,
+        250
+      ],
+      "rms_radius": 1.4142135623730951,
+      "outlier_distance_rms": {
+        "min": 1.5330196407368588,
+        "median": 3.3192049832283663,
+        "max": 4.749155734611624
+      }
+    },
+    {
+      "scenario_id": "rare_5pct_matched",
+      "data_seed": 7008,
+      "shape": [
+        5250,
+        2
+      ],
+      "sha256": {
+        "points": "2c384ecc4cdeab9fb45a47f17e472926c2684cdc5f5b35211f4e7f582d1b2efa",
+        "labels": "a98256d5ef17c689593b7e52b67190f1f77b29727c9876821c9764a2650e68a2",
+        "means": "8bc52234f4b8e3f9c32124940448d89ddadb738d4d838b36cbb561c596775a8d"
+      },
+      "scenario": {
+        "id": "rare_5pct_matched",
+        "dimension": 2,
+        "contamination": "matched",
+        "rare_fraction": 0.05
+      },
+      "n_inliers": 5000,
+      "n_outliers": 250,
+      "outlier_fraction": 0.047619047619047616,
+      "inlier_counts": [
+        1188,
+        1188,
+        1187,
+        1187,
+        250
+      ],
+      "rms_radius": 1.4142135623730951,
+      "outlier_distance_rms": {
+        "min": 1.1391540337896024,
+        "median": 3.2858489911288826,
+        "max": 4.947361372017594
+      }
+    }
+  ],
+  "environment": {
+    "platform": "Windows-11-10.0.26200-SP0",
+    "python": "3.14.3",
+    "packages": {
+      "numpy": "2.4.2",
+      "scipy": "1.18.0",
+      "scikit-learn": "1.9.1",
+      "threadpoolctl": "3.7.0",
+      "joblib": "1.6.0"
+    },
+    "threadpools": [
+      {
+        "user_api": "blas",
+        "internal_api": "openblas",
+        "num_threads": 1,
+        "prefix": "libscipy_openblas",
+        "filepath": "C:\\Users\\DrHieu\\AppData\\Local\\Programs\\Python\\Python314\\Lib\\site-packages\\numpy.libs\\libscipy_openblas64_-74a408729250596b0973e69fdd954eea.dll",
+        "version": "0.3.31.dev",
+        "threading_layer": "pthreads",
+        "architecture": "Haswell"
+      },
+      {
+        "user_api": "blas",
+        "internal_api": "openblas",
+        "num_threads": 1,
+        "prefix": "libscipy_openblas",
+        "filepath": "C:\\Users\\DrHieu\\AppData\\Local\\Programs\\Python\\Python314\\Lib\\site-packages\\scipy.libs\\libscipy_openblas-197ee2fc9b4d071f7e048078cac74115.dll",
+        "version": "0.3.31.dev",
+        "threading_layer": "pthreads",
+        "architecture": "Haswell"
+      },
+      {
+        "user_api": "openmp",
+        "internal_api": "openmp",
+        "num_threads": 1,
+        "prefix": "vcomp",
+        "filepath": "C:\\Users\\DrHieu\\AppData\\Local\\Programs\\Python\\Python314\\Lib\\site-packages\\sklearn\\.libs\\vcomp140.dll",
+        "version": null
+      }
+    ],
+    "source_files_sha256": {
+      "__init__.py": "cdb07f3464cc76eaea875251a896e68a36280019d6b1b1c8d48a9b9b39b1c891",
+      "__main__.py": "2ecf76b7d078b0270d19f9637ec0631e1041c0dcf67a624801a6e1dddb0610c5",
+      "config.py": "a40e3921d0a4fc279e103892fe5829a06af70c843ff131c0ffb30a3f7ff6a95c",
+      "datasets/__init__.py": "e0f1b3f02ce09bd3468b8904f8daf5c8fe0ee95b8b661c6731a00ed6cf7b97d9",
+      "datasets/model.py": "8721b6d081426df723f5cf7adc49c04b993895d2ac81c88d8c4e1fec4c26b632",
+      "datasets/norm25.py": "157b04bd5e9558b00d9f5a36221ed06b55e30feb90104c57a61cc35518056946",
+      "datasets/real_world.py": "80d3d93186a6dce3c1d938b4a1ba4829ec1f3797436e01d452228561d3a13810",
+      "datasets/synthetic.py": "f3c04e3183063579989b110ad4020f94661ee1f97a338d7c92d912fa05feafb2",
+      "evaluation/__init__.py": "457757b49b71c69878aa2844648bd9fcd578b99ace44d62a6a1a2a49bedbd5f9",
+      "evaluation/benchmark.py": "22910b3ed4a7658642c00c18a64a41dc495820816e04945e7e5b9d73a43eeb75",
+      "evaluation/metrics.py": "704b5271a4327f87e0b36088d238b7b305388bac982a47f8a3a3dbb0853d4c8e",
+      "evaluation/results.py": "85dd9190fb2f7f6a1c0cbd4250229fd64681655b664e4df318d40f90b7dffbb9",
+      "initialization/__init__.py": "6c3d189271a88a585159ff503e55c92ae6e9d66b91d568619353a6cbbb58fc11",
+      "initialization/sampling.py": "9f052c82de098cb6250119e56991ddbc9397b8ad49b8a82fb52669a76f47ffa0",
+      "optimization/__init__.py": "540ddd2951a2def906369e3e9e96e876d491fb532a3c142af790e3ad8f676c0d",
+      "optimization/lloyd.py": "9b011f2973116cb39dc1364a046f46896da3c795c94d8cae29d40da567567a76"
+    }
+  }
+}

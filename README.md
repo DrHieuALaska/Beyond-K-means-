@@ -1,0 +1,122 @@
+# k-means++ reproduction and robustness benchmark
+
+This project reproduces the Cloud and Norm25 experiments from Arthur and Vassilvitskii's 2007 paper and studies how different seeding methods handle remote outliers and genuine rare clusters. Every experiment runs from a JSON config and saves one row per trial.
+
+## Run the experiments
+
+From the repository root, create an environment and install the pinned milestone dependencies. The recorded runs used Python 3.14.
+
+```powershell
+python -m venv .venv
+.venv\Scripts\python -m pip install -r requirements.txt
+.venv\Scripts\python -m unittest discover -s tests -v
+```
+
+The package also supports a compatible dependency resolution through `python -m pip install -e .` on Python 3.11 or newer.
+
+| Experiment | Config | Scope |
+| --- | --- | --- |
+| Cloud | `configs/reproduction/cloud.json` | Original unscaled data, 20 trials at each of `k = 10, 25, 50` |
+| Norm25 | `configs/reproduction/norm25.json` | Reconstructed historical dataset, same trial grid |
+| Remote outliers | `configs/robustness/remote_outliers.json` | Clean, single, diffuse, and compact contamination in 2D, plus selected 15D cases |
+| Rare clusters | `configs/robustness/rare_clusters.json` | Genuine groups of 0.5%, 1%, and 5%, with clean and matched-contaminant cases |
+
+```powershell
+.venv\Scripts\python -m kmeans_bench configs/reproduction/cloud.json
+.venv\Scripts\python -m kmeans_bench configs/reproduction/norm25.json
+.venv\Scripts\python -m kmeans_bench configs/robustness/remote_outliers.json
+.venv\Scripts\python -m kmeans_bench configs/robustness/rare_clusters.json
+```
+
+Use `--output <new-directory>` to choose a destination. By default, the runner creates `results/<name>/<UTC-run-id>/`. The first Cloud run downloads the [original UCI data file](https://archive.ics.uci.edu/ml/machine-learning-databases/undocumented/taylor/cloud.data) into `data/cache/cloud.data` and checks the raw file against a pinned SHA-256. For an offline run, place the same file in that directory or use `--data-dir` to point to an existing copy. Norm25 is generated locally.
+
+To replay a run, pass its saved `config.json` to the same command. Its historical reference values are copied into the result directory when applicable. The result metadata records package versions, source and dataset hashes, and the active numerical thread pools. Wall-clock measurements vary by machine and load.
+
+To define another experiment, copy a config and give it a new `name`. Use `k`, `methods`, `trials`, `run_seed`, and `max_iter` to set the fit protocol. Mixture configs also specify `n_inliers`, `data_seeds`, and a list of `scenarios`, each with its own `id`, `dimension`, and `contamination`. The mixture generator uses five components. Historical configs can include a `paper_reference` JSON path relative to the config file.
+
+## Repository layout
+
+```text
+src/kmeans_bench/
+  __main__.py       CLI and output writing
+  config.py         configuration validation
+  datasets/         historical inputs, controlled mixtures, dataset manifests
+  initialization/   uniform, original D², greedy D², and capped D² sampling
+  optimization/     shared Lloyd iterations
+  evaluation/       trials, metrics, summaries, and paper comparisons
+configs/
+  reproduction/     two historical configs and published table values
+  robustness/       remote-outlier and rare-cluster configs
+tests/              dataset, optimizer, and replay checks
+results/milestone/  raw results, summaries, and findings from the recorded runs
+```
+
+## Add an initializer
+
+Each built-in seeding method has its own class in `initialization/`. They share the `Initializer` interface. The three distance-weighted methods reuse the nearest-distance update loop in `distance_weighted.py` and supply their own sampling rules.
+
+For an independent strategy, create a module such as `src/kmeans_bench/initialization/farthest_first.py` and implement `_seed` on `Initializer`. This example starts at a random row, then selects the row farthest from its nearest selected center.
+
+```python
+import numpy as np
+from scipy.spatial.distance import cdist
+
+from kmeans_bench.initialization import Initializer, Seeding
+
+
+class FarthestFirstInitializer(Initializer):
+    def _seed(self, points, k, rng):
+        indices = [int(rng.integers(len(points)))]
+        nearest = np.full(len(points), np.inf)
+        for _ in range(k - 1):
+            distances = cdist(points, points[[indices[-1]]], metric="sqeuclidean")[:, 0]
+            np.minimum(nearest, distances, out=nearest)
+            nearest[indices[-1]] = -np.inf
+            indices.append(int(nearest.argmax()))
+        return Seeding(tuple(indices), len(points) * (k - 1))
+```
+
+Set the following fields in an experiment config. The runner imports the class from the active Python environment and uses `farthest_first` as the name in the output CSVs.
+
+```json
+{
+  "methods": ["kmeans_pp", "farthest_first"],
+  "initializers": {
+    "farthest_first": {
+      "class": "kmeans_bench.initialization.farthest_first:FarthestFirstInitializer"
+    }
+  }
+}
+```
+
+Use the optional `options` object inside a class specification to pass keyword arguments to its constructor. A strategy receives the run's random generator and returns `k` distinct input row indices and the number of distance evaluations. Keep the input points and strategy configuration read-only across runs. The built-in method names, `cap_factor`, and `greedy_local_trials` still work in existing configs.
+
+## Experimental protocol
+
+### Paper reproduction
+
+Cloud uses the first 1,024-row block of the UCI file. Norm25 recreates the archived generator, including its random sequence and Gaussian CDF interpolation. The archived generator assigns 400 points to each of 25 centers. At the generating centers, the reconstructed dataset gives a potential per point of 15.5698 at archived precision. [Original test archive](https://web.archive.org/web/20120403105204id_/http://www.stanford.edu/~darthur/kMeansppTest.zip)
+
+The two methods use fresh initialization seeds and the same Lloyd implementation. Lloyd stops when assignments stabilize or the config's `max_iter` is reached. It keeps the previous center of each empty cluster, whereas the historical implementation drops empty clusters. The recorded `occupied_clusters` and `converged` fields make these cases visible. The comparison uses the paper's rounded mean and minimum final SSE per point and mean total time. Interpret absolute timing differences in light of the hardware and implementation. [Paper, Tables 1–2](https://theory.stanford.edu/~sergei/papers/kMeansPP-soda.pdf)
+
+### Robustness
+
+Each scenario uses 5,000 inliers from five spherical Gaussian components with unit coordinate variance. For each of eight dataset seeds, the four stochastic methods get ten starts with shared first seeds. The true-mean diagnostic runs once per generated dataset. Clean and contaminated pairs reuse their inlier points and labels. Method order is shuffled reproducibly within each trial.
+
+- **Remote outliers.** Distances use the nearest generating mean and the inlier RMS radius `r = √d`. Single outliers are placed at the requested distance. Diffuse contaminants are distributed over directions at distances between the requested value and that value plus `0.1r`. Compact contamination adds small Gaussian jitter around a single location at the requested distance. The metadata records each condition's realized distances and outlier fraction.
+- **Rare clusters.** The contaminating component mirrors the genuine rare component across the four common centers. The pair has equal sample counts, equal covariance, and equal distance from the nearest common mean. The rare component's label defines the recovery target.
+- **Capped seeding.** The candidate weight is `min(D², cap_factor × median(positive D²))`, recomputed after each chosen center. Both configs fix `cap_factor` at 4. Greedy seeding draws `2 + floor(log(k))` candidates per step by default. The diagnostic starts Lloyd from the true inlier means and still fits all points. [Related work on capped seeding](https://arxiv.org/html/2309.02710)
+
+### Result files
+
+| File | Contents |
+| --- | --- |
+| `runs.csv` | One row per fit, with data seed, start seed, selected row indices, initial and final SSE, timing in ns, iterations, distance evaluations, and available recovery metrics |
+| `summary.csv` | Run counts, means, medians, sample standard deviations, minima, and maxima by scenario, `k`, and method |
+| `paper_comparison.csv` | Published and observed metrics, improvements over uniform seeding, and the gap in percentage points |
+| `paired_deltas.csv` | Method minus vanilla k-means++ on paired trials. The intervals bootstrap dataset-level mean differences, using 4,000 resamples. |
+| `metadata.json` | Source and dataset hashes, realized contamination, environment, and run count |
+
+Inlier ARI compares the nearest-center partition with generating labels after removing injected rows from the evaluation. Inlier SSE uses those same rows and the centers fitted on all points. Rare-cluster F1 uses a one-to-one matching that maximizes the sum of per-component F1 scores. Undefined metrics are blank in the CSV. Original and capped seeding count distances needed to select the centers. Distance calculations solely for reporting the initial SSE fall outside the recorded algorithm time and counters.
+
+See [the recorded milestone results](results/milestone/README.md) for the comparison and robustness findings.

@@ -1,0 +1,82 @@
+{
+  "started_utc": "2026-11-30T14:00:25.668901+00:00",
+  "config_source": "norm25.json",
+  "run_count": 120,
+  "datasets": [
+    {
+      "scenario_id": "paper",
+      "data_seed": 1,
+      "shape": [
+        10000,
+        15
+      ],
+      "sha256": {
+        "points": "1551c7a561696973343fcdd7c56d0104eeb17c7a88090b88d233fe03a12b301a",
+        "labels": "e62f21dd23bf3940c6f2dc7e8b11d20021cfe762728f9b7348e4be852720cd8f",
+        "means": "5927634dc6586f64e95bbb3692216b43efa0cddd687d4bef5f292820f9bb392b"
+      },
+      "source_url": "https://web.archive.org/web/20120403105204id_/http://www.stanford.edu/~darthur/kMeansppTest.zip",
+      "generator": "archived Norm25, Microsoft C rand",
+      "generator_seed": 1
+    }
+  ],
+  "environment": {
+    "platform": "Windows-11-10.0.26200-SP0",
+    "python": "3.14.3",
+    "packages": {
+      "numpy": "2.4.2",
+      "scipy": "1.18.0",
+      "scikit-learn": "1.9.1",
+      "threadpoolctl": "3.7.0",
+      "joblib": "1.6.0"
+    },
+    "threadpools": [
+      {
+        "user_api": "blas",
+        "internal_api": "openblas",
+        "num_threads": 1,
+        "prefix": "libscipy_openblas",
+        "filepath": "C:\\Users\\DrHieu\\AppData\\Local\\Programs\\Python\\Python314\\Lib\\site-packages\\numpy.libs\\libscipy_openblas64_-74a408729250596b0973e69fdd954eea.dll",
+        "version": "0.3.31.dev",
+        "threading_layer": "pthreads",
+        "architecture": "Haswell"
+      },
+      {
+        "user_api": "blas",
+        "internal_api": "openblas",
+        "num_threads": 1,
+        "prefix": "libscipy_openblas",
+        "filepath": "C:\\Users\\DrHieu\\AppData\\Local\\Programs\\Python\\Python314\\Lib\\site-packages\\scipy.libs\\libscipy_openblas-197ee2fc9b4d071f7e048078cac74115.dll",
+        "version": "0.3.31.dev",
+        "threading_layer": "pthreads",
+        "architecture": "Haswell"
+      },
+      {
+        "user_api": "openmp",
+        "internal_api": "openmp",
+        "num_threads": 1,
+        "prefix": "vcomp",
+        "filepath": "C:\\Users\\DrHieu\\AppData\\Local\\Programs\\Python\\Python314\\Lib\\site-packages\\sklearn\\.libs\\vcomp140.dll",
+        "version": null
+      }
+    ],
+    "source_files_sha256": {
+      "__init__.py": "cdb07f3464cc76eaea875251a896e68a36280019d6b1b1c8d48a9b9b39b1c891",
+      "__main__.py": "2ecf76b7d078b0270d19f9637ec0631e1041c0dcf67a624801a6e1dddb0610c5",
+      "config.py": "a40e3921d0a4fc279e103892fe5829a06af70c843ff131c0ffb30a3f7ff6a95c",
+      "datasets/__init__.py": "e0f1b3f02ce09bd3468b8904f8daf5c8fe0ee95b8b661c6731a00ed6cf7b97d9",
+      "datasets/model.py": "8721b6d081426df723f5cf7adc49c04b993895d2ac81c88d8c4e1fec4c26b632",
+      "datasets/norm25.py": "157b04bd5e9558b00d9f5a36221ed06b55e30feb90104c57a61cc35518056946",
+      "datasets/real_world.py": "80d3d93186a6dce3c1d938b4a1ba4829ec1f3797436e01d452228561d3a13810",
+      "datasets/synthetic.py": "f3c04e3183063579989b110ad4020f94661ee1f97a338d7c92d912fa05feafb2",
+      "evaluation/__init__.py": "457757b49b71c69878aa2844648bd9fcd578b99ace44d62a6a1a2a49bedbd5f9",
+      "evaluation/benchmark.py": "22910b3ed4a7658642c00c18a64a41dc495820816e04945e7e5b9d73a43eeb75",
+      "evaluation/metrics.py": "704b5271a4327f87e0b36088d238b7b305388bac982a47f8a3a3dbb0853d4c8e",
+      "evaluation/results.py": "85dd9190fb2f7f6a1c0cbd4250229fd64681655b664e4df318d40f90b7dffbb9",
+      "initialization/__init__.py": "6c3d189271a88a585159ff503e55c92ae6e9d66b91d568619353a6cbbb58fc11",
+      "initialization/sampling.py": "9f052c82de098cb6250119e56991ddbc9397b8ad49b8a82fb52669a76f47ffa0",
+      "optimization/__init__.py": "540ddd2951a2def906369e3e9e96e876d491fb532a3c142af790e3ad8f676c0d",
+      "optimization/lloyd.py": "9b011f2973116cb39dc1364a046f46896da3c795c94d8cae29d40da567567a76"
+    }
+  }
+}

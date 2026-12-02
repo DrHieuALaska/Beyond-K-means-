@@ -1,0 +1,80 @@
+from time import perf_counter_ns
+
+import numpy as np
+
+from ..datasets.norm25 import load_norm25
+from ..datasets.real_world import load_cloud
+from ..datasets.synthetic import make_mixture
+from ..initialization.kmeans_pp import KMeansPlusPlusInitializer
+from ..initialization.sampling import build_initializers
+from ..optimization.lloyd import assign, lloyd
+from .metrics import evaluate
+
+
+def _datasets(config, data_dir):
+    if config["dataset"] == "mixture":
+        for case in config["scenarios"]:
+            for seed in config["data_seeds"]:
+                yield case["id"], seed, make_mixture(case, seed, config["n_inliers"])
+    elif config["dataset"] == "norm25":
+        yield "paper", 1, load_norm25()
+    else:
+        yield "paper", None, load_cloud(data_dir)
+
+
+def _run(config, dataset, k, initializer, run_seed):
+    points = dataset.points
+    indices = None
+    seed_evaluations = 0
+    start = perf_counter_ns()
+    if initializer is None:
+        centers = dataset.means
+    else:
+        selected = initializer.seed(points, k, np.random.default_rng(run_seed))
+        indices = selected.indices
+        seed_evaluations = selected.distance_evaluations
+        centers = points[list(indices)]
+    seed_time = perf_counter_ns() - start
+    start = perf_counter_ns()
+    fit = lloyd(points, centers, config["max_iter"])
+    lloyd_time = perf_counter_ns() - start
+    _, initial_distances = assign(points, centers)
+    return {
+        "seed_indices": indices, "seed_time_ns": seed_time if indices is not None else 0,
+        "lloyd_time_ns": lloyd_time, "total_time_ns": lloyd_time + (seed_time if indices is not None else 0),
+        "seed_distance_evaluations": seed_evaluations,
+        "lloyd_distance_evaluations": fit.distance_evaluations,
+        "lloyd_iterations": fit.iterations, "converged": fit.converged,
+        **evaluate(dataset, indices, initial_distances, fit),
+    }
+
+
+def benchmark(config, data_dir, progress=print):
+    initializers = build_initializers(config)
+    rows = []
+    manifests = []
+    # Custom strategies only see actual experiment inputs.
+    toy = np.arange(12, dtype=float).reshape(6, 2)
+    KMeansPlusPlusInitializer().seed(toy, 3, np.random.default_rng(0))
+    lloyd(toy, toy[[0, 3, 4]], 2)
+
+    for case, data_seed, dataset in _datasets(config, data_dir):
+        progress(f"{config['name']} / {case} / data seed {data_seed} / {dataset.points.shape}")
+        manifests.append({"scenario_id": case, "data_seed": data_seed, **dataset.manifest()})
+        for k in config["k"]:
+            for trial in range(config["trials"]):
+                run_rng, order_rng = np.random.SeedSequence([config["run_seed"], k, trial, data_seed or 0]).spawn(2)
+                run_seed = int(run_rng.generate_state(1, dtype=np.uint64)[0])
+                order = np.random.default_rng(order_rng).permutation(config["methods"])
+                for method in order.tolist():
+                    if method == "oracle" and trial != 0:
+                        continue
+                    actual_seed = None if method == "oracle" else run_seed
+                    result = _run(config, dataset, k, initializers.get(method), actual_seed)
+                    rows.append({
+                        "experiment": config["name"], "dataset": config["dataset"], "scenario_id": case,
+                        "n": len(dataset.points), "dimension": dataset.points.shape[1], "k": k, "data_seed": data_seed,
+                        "trial": trial + 1, "run_seed": actual_seed, "method": method,
+                        "n_outliers": dataset.metadata.get("n_outliers", 0), **result,
+                    })
+    return rows, manifests

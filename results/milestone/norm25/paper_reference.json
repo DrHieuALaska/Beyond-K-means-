@@ -1,0 +1,46 @@
+{
+  "norm25": {
+    "10": {
+      "mean_final_sse_per_point": [
+        136500,
+        8.47
+      ],
+      "min_final_sse_per_point": [
+        117400,
+        0.93
+      ],
+      "mean_total_time_s": [
+        0.12,
+        46.72
+      ]
+    },
+    "25": {
+      "mean_final_sse_per_point": [
+        42330,
+        99.96
+      ],
+      "min_final_sse_per_point": [
+        19140,
+        99.92
+      ],
+      "mean_total_time_s": [
+        0.9,
+        87.79
+      ]
+    },
+    "50": {
+      "mean_final_sse_per_point": [
+        7750,
+        99.81
+      ],
+      "min_final_sse_per_point": [
+        14.74,
+        0.53
+      ],
+      "mean_total_time_s": [
+        2.04,
+        -1.62
+      ]
+    }
+  }
+}

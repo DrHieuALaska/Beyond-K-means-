@@ -1,0 +1,46 @@
+{
+  "cloud": {
+    "10": {
+      "mean_final_sse_per_point": [
+        7921,
+        22.33
+      ],
+      "min_final_sse_per_point": [
+        6284,
+        10.37
+      ],
+      "mean_total_time_s": [
+        0.08,
+        51.09
+      ]
+    },
+    "25": {
+      "mean_final_sse_per_point": [
+        3637,
+        42.76
+      ],
+      "min_final_sse_per_point": [
+        2550,
+        22.6
+      ],
+      "mean_total_time_s": [
+        0.11,
+        43.21
+      ]
+    },
+    "50": {
+      "mean_final_sse_per_point": [
+        1867,
+        39.01
+      ],
+      "min_final_sse_per_point": [
+        1407,
+        23.07
+      ],
+      "mean_total_time_s": [
+        0.16,
+        41.99
+      ]
+    }
+  }
+}
